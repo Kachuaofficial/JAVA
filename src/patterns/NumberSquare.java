@@ -1,23 +1,6 @@
 package patterns;
 
-/**
- * Teaching Example: Print a Number Square
- * 
- * Problem Statement:
- * Given a number of rows N, print a square where every cell contains its column index (or a number).
- * Example for N = 4:
- * 1 2 3 4
- * 1 2 3 4
- * 1 2 3 4
- * 1 2 3 4
- * 
- * Approach:
- * Nested loops. The outer loop controls rows (from 1 to N).
- * The inner loop controls columns and prints the column number `j`.
- * 
- * Time Complexity: O(N^2)
- * Space Complexity: O(1)
- */
+
 public class NumberSquare {
     
     public static void printNumberSquare(int n) {

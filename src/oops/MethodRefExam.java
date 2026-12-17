@@ -1,3 +1,5 @@
+package oops;
+
 import java.util.function.Function; //
 
 class StringHelper {

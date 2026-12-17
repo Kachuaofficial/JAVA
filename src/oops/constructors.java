@@ -1,3 +1,5 @@
+package oops;
+
 public class constructors {
     public static void main(String[] args) {
         Student s1 = new Student();
@@ -12,9 +14,9 @@ public class constructors {
         System.out.println(s2.name);
 
     }
-}
 
-class Student{
+    // nested class taaki co.java wali Student class se naam clash na ho
+    static class Student{
     int roll;
     String name;
     String password;
@@ -41,4 +43,5 @@ class Student{
     }
 
  
+}
 }
